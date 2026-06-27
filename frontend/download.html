@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download — SecureShare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="download">
+
+  <nav>
+    <a href="index.html" class="nav-logo">secure<span>/</span>share</a>
+    <a href="upload.html">Upload</a>
+    <a href="download.html">Download</a>
+  </nav>
+
+  <div class="page">
+    <div class="section-header">
+      <div class="eyebrow">Retrieve file</div>
+      <h1>Decrypt &amp; Download</h1>
+      <p>Enter the File ID and your 256-bit key. Decryption happens server-side; plaintext is streamed directly to your browser.</p>
+    </div>
+
+    <div id="alert-box"></div>
+
+    <div class="card">
+      <div class="card-title">Stored files — click "Use" to autofill ID</div>
+      <div id="file-list"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Decryption credentials</div>
+      <div class="form-row">
+        <label>File ID</label>
+        <input type="text" id="file-id-input" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" />
+      </div>
+      <div class="form-row">
+        <label>Decryption key (hex)</label>
+        <input type="password" id="key-input" placeholder="64-character hex key" autocomplete="off" />
+      </div>
+    </div>
+
+    <button class="btn btn-primary" id="download-btn" style="width:100%">
+      Decrypt &amp; Download
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

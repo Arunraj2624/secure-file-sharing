@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecureShare — Encrypted File Transfer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="index">
+
+  <nav>
+    <a href="index.html" class="nav-logo">secure<span>/</span>share</a>
+    <a href="upload.html">Upload</a>
+    <a href="download.html">Download</a>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-badge">AES-256-GCM · B.E. Networking Mini Project</div>
+    <h1>Files encrypted.<br><em>Keys in your hands.</em></h1>
+    <p>End-to-end symmetric encryption for every file you share. Zero plaintext ever touches the server's storage.</p>
+    <div class="hero-actions">
+      <a href="upload.html" class="btn btn-primary">Encrypt &amp; Upload →</a>
+      <a href="download.html" class="btn btn-outline">Decrypt &amp; Download</a>
+    </div>
+  </div>
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="icon">🔐</div>
+      <h3>AES-256-GCM</h3>
+      <p>Industry-standard authenticated encryption. Each file gets a unique 256-bit key and 96-bit nonce.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🗝️</div>
+      <h3>Key-per-file</h3>
+      <p>Your decryption key is shown once at upload time. The server stores only the ciphertext.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">✅</div>
+      <h3>Integrity check</h3>
+      <p>GCM's authentication tag detects any tampering or corruption before decryption proceeds.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🌐</div>
+      <h3>REST API</h3>
+      <p>Flask backend with CORS. Any HTTP client or frontend can integrate in minutes.</p>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="section-header">
+      <div class="eyebrow">Stored files</div>
+      <h1>Encrypted vault</h1>
+      <p>Files currently in the system. Plaintext is never written to disk.</p>
+    </div>
+    <div class="card">
+      <div id="file-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
